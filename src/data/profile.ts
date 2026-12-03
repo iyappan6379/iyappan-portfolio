@@ -1,5 +1,5 @@
 export const profile = {
-  name: "IYAPPAN S.",
+  name: "IYAPPAN S",
   roles: "Forward Deployed Engineer | AI Integration Engineer | Full Stack Developer | DevOps Engineer",
   email: "iyappan3680@gmail.com",
   location: "Bengaluru, Karnataka, India",

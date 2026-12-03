@@ -5,7 +5,7 @@ const highlights = ["Full-Stack Development", "AI Agent Integration", "DevOps & 
 export default function About() {
   return (
     <section id="about" className="relative py-24 sm:py-32 bg-[#0b0b0b]">
-      <div className="max-w-7xl mx-auto px-5 sm:px-8 grid lg:grid-cols-2 gap-14 items-center">
+      <div className="max-w-7xl mx-auto px-5 sm:px-8 grid grid-cols-[minmax(0,1fr)] lg:grid-cols-2 gap-14 items-center">
         <div>
           <SectionHeading kicker="01 — About" title="ENGINEERING IDEAS INTO REALITY." />
           <Reveal delay={0.1}>
@@ -17,7 +17,7 @@ export default function About() {
           </Reveal>
         </div>
         <Reveal delay={0.15}>
-          <div className="glass rounded-3xl p-6 sm:p-8 font-mono text-sm leading-7" aria-label="Technical visual">
+          <div className="glass rounded-3xl p-5 sm:p-8 font-mono text-xs sm:text-sm leading-7" aria-label="Technical visual">
             <p className="text-[#a1a1aa]">~/iyappan — whoami</p>
             <p><span className="text-[#ff5c8a]">const</span> <span className="text-[#477bff]">engineer</span> = {"{"}</p>
             <p className="pl-5">build: <span className="text-emerald-300">"full-stack apps"</span>,</p>

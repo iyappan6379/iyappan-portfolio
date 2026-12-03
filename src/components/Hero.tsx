@@ -44,7 +44,7 @@ export default function Hero() {
       <NetworkCanvas />
       <div className="relative max-w-7xl mx-auto px-5 sm:px-8 pt-32 pb-24 w-full">
         <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.7 }} className="font-mono text-xs sm:text-sm tracking-[0.4em] text-[#a1a1aa]">HELLO, I'M — {profile.location.toUpperCase()}</motion.p>
-        <h1 ref={nameRef} className="font-display font-extrabold leading-[0.95] mt-4 text-[17vw] sm:text-[13vw] lg:text-[9.5rem]">
+        <h1 ref={nameRef} className="font-display font-extrabold leading-[0.95] mt-4 text-[11.5vw] sm:text-[13vw] lg:text-[9.5rem]">
           <span className="block overflow-hidden"><span className="hero-line block">IYAPPAN</span></span>
           <span className="block overflow-hidden"><span className="hero-line block grad-text">S</span></span>
         </h1>

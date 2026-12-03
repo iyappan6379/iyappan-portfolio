@@ -19,7 +19,11 @@ export default function Projects() {
                   <h3 className="font-display text-2xl sm:text-4xl font-bold mt-3 group-hover:grad-text transition">{p.title}</h3>
                   <p className="mt-4 text-[#a1a1aa] leading-relaxed max-w-2xl">{p.description}</p>
                   <div className="mt-6 flex flex-wrap gap-2">{p.tech.map((t) => (<span key={t} className="rounded-full border border-white/12 px-3 py-1 text-xs text-white/85">{t}</span>))}</div>
-                  <p className="mt-7 inline-flex items-center gap-1 text-sm text-[#a1a1aa]">Case study available on request <ArrowUpRight size={16} /></p>
+                  {("link" in p && p.link) ? (
+                    <a className="mt-7 inline-flex items-center gap-1 text-sm text-[#a1a1aa] hover:text-white transition" href={p.link} target="_blank" rel="noreferrer">View live demo <ArrowUpRight size={16} /></a>
+                  ) : (
+                    <p className="mt-7 inline-flex items-center gap-1 text-sm text-[#a1a1aa]">Case study available on request <ArrowUpRight size={16} /></p>
+                  )}
                 </div>
               </article>
             </Reveal>

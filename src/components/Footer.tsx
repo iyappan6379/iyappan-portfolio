@@ -6,7 +6,7 @@ export default function Footer() {
     <footer className="border-t border-white/8 py-12">
       <div className="max-w-7xl mx-auto px-5 sm:px-8 flex flex-col md:flex-row gap-8 md:items-end justify-between">
         <div>
-          <p className="font-display text-3xl font-extrabold">IYAPPAN <span className="text-[#477bff]">S.</span></p>
+          <p className="font-display text-3xl font-extrabold">IYAPPAN <span className="text-[#477bff]">S</span></p>
           <p className="mt-2 text-sm text-[#a1a1aa]">Forward Deployed Engineer | AI Integration | Full Stack | DevOps</p>
           <p className="mt-4 text-xs text-zinc-500">© {new Date().getFullYear()} Iyappan S. All rights reserved.</p>
         </div>

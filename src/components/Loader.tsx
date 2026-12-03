@@ -1,8 +1,10 @@
 import { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
+
 export default function Loader() {
   const [count, setCount] = useState(0);
   const [done, setDone] = useState(false);
+
   useEffect(() => {
     const start = performance.now();
     let raf = 0;
@@ -14,12 +16,13 @@ export default function Loader() {
     raf = requestAnimationFrame(tick);
     return () => cancelAnimationFrame(raf);
   }, []);
+
   return (
     <AnimatePresence>
       {!done && (
         <motion.div className="fixed inset-0 z-[100] bg-[#080808] flex flex-col items-center justify-center" exit={{ y: "-100%" }} transition={{ duration: 0.7, ease: [0.76, 0, 0.24, 1] }} aria-hidden>
           <div className="flex overflow-hidden">
-            {"IYAPPAN S.".split("").map((c, i) => (
+            {"IYAPPAN S".split("").map((c, i) => (
               <motion.span key={i} initial={{ y: "110%" }} animate={{ y: 0 }} transition={{ delay: i * 0.05, duration: 0.5 }} className="font-display text-4xl sm:text-6xl font-extrabold">{c === " " ? "\u00A0" : c}</motion.span>
             ))}
           </div>

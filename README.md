@@ -1,4 +1,4 @@
-# IYAPPAN S. — Cinematic Developer Portfolio
+# IYAPPAN S — Cinematic Developer Portfolio
 
 React + Vite + TypeScript + Tailwind CSS v4, Framer Motion, GSAP, Lucide React.
 

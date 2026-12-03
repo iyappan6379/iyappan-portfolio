@@ -20,7 +20,7 @@ export default function Navbar() {
   return (
     <header className={`fixed top-0 inset-x-0 z-50 transition-all ${scrolled ? "glass" : "bg-transparent"}`}>
       <nav className="max-w-7xl mx-auto flex items-center justify-between px-5 sm:px-8 py-4" aria-label="Main">
-        <a href="#home" className="font-display font-extrabold tracking-wide text-lg">IYAPPAN <span className="text-[#477bff]">S.</span></a>
+        <a href="#home" className="font-display font-extrabold tracking-wide text-lg">IYAPPAN <span className="text-[#477bff]">S</span></a>
         <ul className="hidden md:flex items-center gap-8 text-sm">
           {links.map(([label, href]) => (
             <li key={href}><a href={href} className={`transition ${active === href.slice(1) ? "text-white" : "text-[#a1a1aa] hover:text-white"}`}>{label}{active === href.slice(1) && <span className="block h-px bg-gradient-to-r from-[#8f1748] to-[#477bff] mt-1" />}</a></li>

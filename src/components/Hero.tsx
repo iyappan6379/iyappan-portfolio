@@ -46,7 +46,7 @@ export default function Hero() {
         <motion.p initial={{ opacity: 0 }} animate={{ opacity: 1 }} transition={{ delay: 1.7 }} className="font-mono text-xs sm:text-sm tracking-[0.4em] text-[#a1a1aa]">HELLO, I'M — {profile.location.toUpperCase()}</motion.p>
         <h1 ref={nameRef} className="font-display font-extrabold leading-[0.95] mt-4 text-[17vw] sm:text-[13vw] lg:text-[9.5rem]">
           <span className="block overflow-hidden"><span className="hero-line block">IYAPPAN</span></span>
-          <span className="block overflow-hidden"><span className="hero-line block grad-text">S.</span></span>
+          <span className="block overflow-hidden"><span className="hero-line block grad-text">S</span></span>
         </h1>
         <motion.div initial={{ opacity: 0, y: 24 }} animate={{ opacity: 1, y: 0 }} transition={{ delay: 2, duration: .7 }}>
           <p className="mt-6 font-display text-xl sm:text-3xl font-bold leading-snug">I BUILD INTELLIGENT SYSTEMS.<br /><span className="text-[#a1a1aa]">I ENGINEER DIGITAL EXPERIENCES.</span></p>
